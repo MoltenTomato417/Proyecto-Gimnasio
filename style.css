@@ -1,0 +1,117 @@
+body{
+    background: #f4f6f9;
+    font-family: 'Segoe UI', sans-serif;
+    overflow-x: hidden;
+}
+
+/* NAVBAR */
+.navbar{
+    background: #0f172a;
+}
+
+.nav-link{
+    color: white !important;
+    transition: 0.3s;
+}
+
+.nav-link:hover{
+    color: #22c55e !important;
+}
+
+/* HERO */
+.hero{
+
+    min-height: 70vh;
+
+    background:
+    linear-gradient(rgba(0,0,0,0.65), rgba(0,0,0,0.65)),
+    url('https://images.unsplash.com/photo-1517836357463-d25dfeac3438');
+
+    background-size: cover;
+    background-position: center;
+
+    padding: 20px;
+}
+
+/* TARJETAS */
+.card-service{
+
+    background: rgba(255,255,255,0.25);
+
+    backdrop-filter: blur(12px);
+
+    border-radius: 25px;
+
+    border: 2px solid rgba(34,197,94,0.5);
+
+    box-shadow:
+    0 10px 25px rgba(0,0,0,0.15),
+    0 0 15px rgba(34,197,94,0.2);
+
+    transition: 0.4s;
+
+    color: #1e293b;
+}
+
+.card-service:hover{
+
+    transform: translateY(-10px) scale(1.03);
+
+    box-shadow:
+    0 20px 40px rgba(0,0,0,0.2),
+    0 0 25px rgba(34,197,94,0.5);
+}
+
+/* RESULTADOS */
+#resultadoBusqueda .card{
+
+    border-radius: 20px;
+
+    border: none;
+
+    animation: fadeIn 0.5s ease;
+}
+
+.list-group-item{
+
+    transition: 0.3s;
+}
+
+.list-group-item:hover{
+
+    background: #22c55e;
+    color: white;
+}
+
+/* FOOTER */
+.footer{
+    background: #0f172a;
+}
+
+/* ANIMACION */
+.fade-in{
+    animation: fadeIn 1s ease;
+}
+
+@keyframes fadeIn{
+
+    from{
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to{
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+}
+
+/* RESPONSIVE */
+@media(max-width:768px){
+
+    .hero h1{
+        font-size: 2rem;
+    }
+
+}

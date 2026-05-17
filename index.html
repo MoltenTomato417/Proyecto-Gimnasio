@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sinergia Fitness</title>
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<!-- =========================
+        NAVBAR
+========================= -->
+<nav class="navbar navbar-expand-lg navbar-dark fixed-top shadow">
+    <div class="container">
+        <!-- LOGO -->
+        <a class="navbar-brand fw-bold" href="index.html">
+            💪 Sinergia Fitness
+        </a>
+
+        <!-- BOTON RESPONSIVE -->
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <!-- MENU -->
+        <div class="collapse navbar-collapse" id="menu">
+            <ul class="navbar-nav ms-auto align-items-lg-center">
+                <li class="nav-item">
+                    <a class="nav-link active" href="index.html">Inicio</a>
+                </li>
+
+                <!-- DROPDOWN -->
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">
+                        Servicios
+                    </a>
+                    <ul class="dropdown-menu">
+                        <li><a class="dropdown-item" href="servicios.html#entrenamiento">Entrenamiento</a></li>
+                        <li><a class="dropdown-item" href="servicios.html#nutricion">Nutrición</a></li>
+                        <li><a class="dropdown-item" href="servicios.html#bienestar">Bienestar</a></li>
+                    </ul>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="nosotros.html">Nosotros</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="blog.html">Blog</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="contacto.html">Contacto</a>
+                </li>
+            </ul>
+
+            <!-- BUSCADOR -->
+            <form class="d-flex ms-lg-4 mt-3 mt-lg-0" id="searchForm">
+                <input class="form-control me-2" type="search" placeholder="Buscar..." id="searchInput">
+                <button class="btn btn-success" type="submit">Buscar</button>
+            </form>
+        </div>
+    </div>
+</nav>
+
+<!-- =========================
+        HERO
+========================= -->
+<section class="hero d-flex align-items-center text-center text-white">
+    <div class="container fade-in">
+        <h1 class="display-3 fw-bold">💪 Transforma tu cuerpo</h1>
+        <p class="lead mt-3">Entrena con profesionales y alcanza tus metas fitness</p>
+        <button class="btn btn-success btn-lg mt-4">Inscríbete ahora</button>
+    </div>
+</section>
+
+<!-- =========================
+        CONTENIDO
+========================= -->
+<div class="container py-5">
+    <!-- RESULTADO BUSCADOR -->
+    <div id="searchResultsContainer" class="mb-4"></div>
+    <div id="resultadoBusqueda" class="mb-4"></div>
+
+    <!-- SERVICIOS -->
+    <div class="row mt-5 g-4" id="contenedorServicios">
+        <!-- ENTRENAMIENTO -->
+        <div class="col-md-4 servicio" id="entrenamiento">
+            <div class="card-service text-center p-4">
+                <h3>🏋️ Entrenamiento</h3>
+                <p>Rutinas personalizadas y asesoría profesional.</p>
+            </div>
+        </div>
+        <!-- NUTRICION -->
+        <div class="col-md-4 servicio" id="nutricion">
+            <div class="card-service text-center p-4">
+                <h3>🥗 Nutrición</h3>
+                <p>Planes nutricionales adaptados a tus objetivos.</p>
+            </div>
+        </div>
+        <!-- BIENESTAR -->
+        <div class="col-md-4 servicio" id="bienestar">
+            <div class="card-service text-center p-4">
+                <h3>🧘 Bienestar</h3>
+                <p>Yoga, relajación y equilibrio físico y mental.</p>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- =========================
+        FOOTER
+========================= -->
+<footer class="footer text-white py-5 mt-5">
+    <div class="container">
+        <div class="row">
+            <div class="col-md-4 mb-4">
+                <h5>💪 Sinergia Fitness</h5>
+                <p>Tu mejor aliado para transformar tu cuerpo y mente.</p>
+            </div>
+            <div class="col-md-4 mb-4">
+                <h5>📍 Contacto</h5>
+                <p>Villavicencio - Meta</p>
+                <p>300 123 4567</p>
+                <p>contacto@sinergiafitness.com</p>
+            </div>
+            <div class="col-md-4 mb-4">
+                <h5>🌐 Redes</h5>
+                <p>Instagram</p>
+                <p>Facebook</p>
+                <p>WhatsApp</p>
+            </div>
+        </div>
+        <hr>
+        <div class="text-center">
+            <p>© 2026 Todos los derechos reservados</p>
+        </div>
+    </div>
+</footer>
+
+<!-- Bootstrap -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+<!-- JS -->
+<script src="js/script.js"></script>
+</body>
+</html>
